@@ -6,4 +6,4 @@ Type the command, `/loot make MobName` and replace MobName with your chosen mob'
 
 See also:
 * [Setting Up Mob Loot](https://github.com/ShoutoGaming/Loottables/wiki/Mob-Loot)
-* [Setting Up Block Loot](https://github.com/RednedEpic/PhatLoots/wiki/Block-Loot)
+* [Setting Up Block Loot](https://github.com/ShoutoGaming/Loottables/wiki/Block-Loot)
