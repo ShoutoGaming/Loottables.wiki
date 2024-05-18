@@ -1,7 +1,7 @@
 # Getting Started
 * [Installing the Plugin](https://github.com/ShoutoGaming/Loottables/wiki/Installin-Plugin)
 * [Editing the Config Files](https://github.com/ShoutoGaming/Loottables/wiki/Editing-the-Config-Files)
-* [Command Reference](https://github.com/RednedEpic/PhatLoots/wiki/Command-Reference)
+* [Command Reference](https://github.com/ShoutoGaming/Loottables/wiki/Command-Reference)
 * [Permission List](https://github.com/RednedEpic/PhatLoots/wiki/Permission-List)
 
 # Loot Tables
