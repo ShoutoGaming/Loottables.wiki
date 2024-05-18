@@ -1,0 +1,14 @@
+# Getting Started
+* [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
+* [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing-the-Config-Files)
+* [Command Reference](https://github.com/RednedEpic/PhatLoots/wiki/Command-Reference)
+* [Permission List](https://github.com/RednedEpic/PhatLoots/wiki/Permission-List)
+
+# Loot Tables
+* [Creating Loot Tables](https://github.com/Redned235/PhatLoots/wiki/Creating-Loot-Tables)
+* [Editing Loot Tables](https://github.com/Redned235/PhatLoots/wiki/Editing-Loot-Tables)
+* [Using the PhatLoots GUI](https://github.com/Redned235/PhatLoots/wiki/Using-the-PhatLoots-GUI)
+* [Setting Up Mob Loot](https://github.com/RednedEpic/PhatLoots/wiki/Mob-Loot)
+* [Setting Up Block Loot](https://github.com/RednedEpic/PhatLoots/wiki/Block-Loot)
+* Utilizing Loot Bags
+* PhatLoots API
